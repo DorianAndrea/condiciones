@@ -1,0 +1,10 @@
+
+.img-card{
+     box-sizing: border-box;
+     cursor: pointer;
+}
+
+.seleccionada{
+   
+    border: 2px solid red;
+}
